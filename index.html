@@ -1,0 +1,93 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="auto">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>3-Card Product Gallery</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <div class="container">
+    <header>
+      <div class="brand" aria-label="Brand">
+        <span class="dot" aria-hidden="true"></span>
+        <span>Nova Shop</span>
+      </div>
+      <button id="themeBtn" class="theme-toggle" aria-pressed="false" aria-label="Toggle theme">
+        <svg id="iconMoon" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"/></svg>
+        <span id="themeLabel">Dark</span>
+      </button>
+    </header>
+
+    <h1>Featured Products</h1>
+    <p class="sub">A clean, responsive 3-card gallery with hover effects, theme toggle, and fade-in animations.</p>
+
+    <section class="grid" id="gallery" aria-label="Product gallery">
+      <!-- Card 1 -->
+      <article class="card" tabindex="0">
+        <div class="media" role="img" aria-label="Aurora Headphones gradient placeholder">
+          <div class="shine"></div>
+          <span class="badge">New</span>
+        </div>
+        <div class="content">
+          <div class="title">Aurora Headphones</div>
+          <div class="meta">Audio • Wireless</div>
+          <div class="row">
+            <div class="price">$129</div>
+            <div class="actions">
+              <button class="btn" aria-label="Add Aurora Headphones to wishlist" title="Wishlist">
+                ❤
+              </button>
+              <button class="btn primary" aria-label="Add Aurora Headphones to cart">Add to cart</button>
+            </div>
+          </div>
+        </div>
+      </article>
+
+      <!-- Card 2 -->
+      <article class="card" tabindex="0">
+        <div class="media" role="img" aria-label="Pulse Smartwatch gradient placeholder">
+          <div class="shine"></div>
+          <span class="badge">-15%</span>
+        </div>
+        <div class="content">
+          <div class="title">Pulse Smartwatch</div>
+          <div class="meta">Wearable • Fitness</div>
+          <div class="row">
+            <div class="price">$169</div>
+            <div class="actions">
+              <button class="btn" aria-label="Add Pulse Smartwatch to wishlist" title="Wishlist">
+                ❤
+              </button>
+              <button class="btn primary" aria-label="Add Pulse Smartwatch to cart">Add to cart</button>
+            </div>
+          </div>
+        </div>
+      </article>
+
+      <!-- Card 3 -->
+      <article class="card" tabindex="0">
+        <div class="media" role="img" aria-label="Nimbus Speaker gradient placeholder">
+          <div class="shine"></div>
+          <span class="badge">Hot</span>
+        </div>
+        <div class="content">
+          <div class="title">Nimbus Speaker</div>
+          <div class="meta">Audio • Portable</div>
+          <div class="row">
+            <div class="price">$89</div>
+            <div class="actions">
+              <button class="btn" aria-label="Add Nimbus Speaker to wishlist" title="Wishlist">
+                ❤
+              </button>
+              <button class="btn primary" aria-label="Add Nimbus Speaker to cart">Add to cart</button>
+            </div>
+          </div>
+        </div>
+      </article>
+    </section>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
